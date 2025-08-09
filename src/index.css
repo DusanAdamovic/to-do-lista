@@ -1,0 +1,67 @@
+ body {
+      margin: 0;
+      height: 100vh;
+      background-color: #ccc; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      color: orange;
+    }
+
+      h1 {
+      color: orange;
+      text-align: center;
+    }
+
+    .button {
+      padding: 15px 35px;
+      font-size: 18px;
+      color: white;
+      background-color: orange;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 0px orange; 
+      margin-right: 20px;
+    }
+
+      .button:last-child {
+      margin-right: 0; 
+    }
+
+    .button:hover {
+      box-shadow: 0 0 15px 5px orange;
+    }
+
+    .submitInput {
+      padding: 12px 20px;
+      font-size: 18px;
+      border: 2px solid orange;
+      border-radius: 8px;
+      outline: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 0px orange;
+
+    }
+
+    .submitInput:focus {
+      box-shadow: 0 0 10px 3px orange; 
+    }
+
+    .submitButton {
+      padding: 15px 35px;
+      font-size: 18px;
+      color: white;
+      background-color: orange;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 0px orange; 
+    }
+
+     .submitButton:hover {
+      box-shadow: 0 0 15px 5px orange;
+    }
